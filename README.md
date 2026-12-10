@@ -65,3 +65,20 @@ In Progress
 
 ### 12. Orders by State
 ![Orders by State](images/12_orders_by_state.png)
+
+
+## Key Findings
+
+- Total orders analysed: 99,441
+- Total customers analysed: 99,441
+- Delivered orders: 96,476 (with delivery dates recorded)
+- Late deliveries: 7,027
+- Late delivery percentage: 8.11%
+- Average delivery time: 12.56 days
+
+## Tools & Technologies
+
+- PostgreSQL
+- pgAdmin 4
+- SQL
+- GitHub
