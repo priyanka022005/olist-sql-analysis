@@ -1,84 +1,81 @@
-Olist E-commerce Sales & Delivery Analysis (SQL)
+Olist E-Commerce Sales & Delivery Analysis
 
-Project Overview
+SQL Data Analytics Project | PostgreSQL
 
-This project analyses the Brazilian E-commerce Public Dataset by Olist using PostgreSQL. The goal is to understand sales performance, customer behaviour, product performance and delivery operations.
+Project Summary
+
+Analysed the Olist Brazilian E-Commerce Dataset using PostgreSQL to explore sales performance, customer activity, payment methods, product performance and delivery operations. Used SQL queries to extract business metrics and identify patterns in e-commerce data.
 
 Tools & Technologies
 
 - PostgreSQL
+- pgAdmin 4
 - SQL
+- Visual Studio Code
 - Git & GitHub
 
-Dataset
+Database Overview
 
-Brazilian E-Commerce Public Dataset by Olist.
+Created and worked with 8 relational tables:
 
-Dataset source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+Table| Description
+Customers| Customer details and locations
+Orders| Order status and timestamps
+Payments| Payment types and values
+Products| Product details and categories
+Order Items| Products, prices and freight
+Sellers| Seller details and locations
+Reviews| Customer ratings and reviews
+Geolocation| ZIP codes and geographical coordinates
 
-Project Objectives
+Analysis Performed
 
-- Analyse total sales and revenue.
-- Identify top-performing products.
-- Understand customer purchasing behaviour.
-- Analyse payment methods.
-- Evaluate order delivery performance.
+1. Total orders and customer analysis
+2. Orders by status
+3. Monthly order trends
+4. Delivery performance and late deliveries
+5. Average delivery time
+6. Monthly revenue analysis
+7. Top 10 best-selling products
+8. Payment method analysis
+9. Average customer review score
+10. Top 10 sellers by revenue
+11. Orders by customer state
+
+Key Metrics
+
+Metric| Result
+Total orders| 99,441
+Customer records| 99,441
+Unique customers| 96,096
+Orders with delivery dates| 96,476
+Late deliveries| 7,827
+Late delivery percentage| 8.11%
+Average delivery time| 12.56 days
+
+Skills Demonstrated
+
+SQL querying, PostgreSQL database management, joins, aggregate functions, grouping, filtering, date functions, basic duplicate-record handling and data analysis.
+
+Project Structure
+
+olist-sql-analysis/
+├── data/
+├── images/
+├── sql/
+├── .gitignore
+└── README.md
+
+- "sql/" – Table creation and analysis queries.
+- "images/" – Screenshots of SQL query results.
+- "data/" – Local dataset files, excluded from GitHub.
 
 Project Status
 
-In Progress 
+SQL Analysis: Completed
 
-## Project Screenshots
+Future Enhancement: Power BI dashboard for interactive data visualisation.
 
-### 1. Total Orders
-![Total Orders](images/01_total_orders.png)
+Conclusion
 
-### 2. Total Customers
-![Total Customers](images/02_total_customers.png)
-
-### 3. Orders by Status
-![Orders by Status](images/03_orders_by_status.png)
-
-### 4. Monthly Orders Trend
-![Monthly Orders Trend](images/04_monthly_orders_trend.png)
-
-### 5. Delivery Performance
-![Delivery Performance](images/05_delivery_performance.png)
-
-### 6. Average Delivery Time
-![Average Delivery Time](images/06_average_delivery_time.png)
-
-### 7. Monthly Revenue
-![Monthly Revenue](images/07_monthly_revenue.png)
-
-### 8. Top Products
-![Top Products](images/08_top_products.png)
-
-### 9. Payment Analysis
-![Payment Analysis](images/09_payment_analysis.png)
-
-### 10. Average Review Score
-![Average Review Score](images/10_average_review_score.png)
-
-### 11. Top Sellers
-![Top Sellers](images/11_top_sellers.png)
-
-### 12. Orders by State
-![Orders by State](images/12_orders_by_state.png)
-
-
-## Key Findings
-
-- Total orders analysed: 99,441
-- Total customers analysed: 99,441
-- Delivered orders: 96,476 (with delivery dates recorded)
-- Late deliveries: 7,027
-- Late delivery percentage: 8.11%
-- Average delivery time: 12.56 days
-
-## Tools & Technologies
-
-- PostgreSQL
-- pgAdmin 4
-- SQL
-- GitHub
+This project provided practical experience in analysing e-commerce data using SQL and PostgreSQL. The analysis highlights order trends, revenue performance and delivery delays, which can help identify areas for operational improvement.
